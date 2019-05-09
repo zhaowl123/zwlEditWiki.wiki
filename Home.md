@@ -5,7 +5,7 @@ iOS点播SDK是适用于iOS平台的云点播SDK。使用此SDK可以与CC视频
  
 ## 设备及开发环境
 
-xCode 集成开发环境。
+Xcode 集成开发环境。
 
 iOS 运行环境：iOS 8.0 及以上系统，armv7、arm64、x86_64的CPU架构
 
